@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio</title>
+  <meta name="description" content="A modern personal portfolio website template.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="#" class="logo">YourName.</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="tag">Web Designer & Developer</p>
+          <h1>Hi, I am <span>Your Name</span><br>Crafting Digital Experiences.</h1>
+          <p class="subtitle">
+            I design and build fast, beautiful, and user-centered websites that help brands stand out.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-ghost" href="#contact">Hire Me</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="avatar" aria-hidden="true">YN</div>
+          <h3>Available for freelance work</h3>
+          <p>Specialized in responsive websites, UI design, and frontend development.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about section">
+      <div class="container about-grid">
+        <div>
+          <p class="section-label">About Me</p>
+          <h2>Turning ideas into polished digital products</h2>
+        </div>
+        <p>
+          I am a passionate developer with a strong focus on clean code, modern UI, and seamless user
+          experiences. I enjoy solving complex problems and transforming concepts into impactful products.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label">My Work</p>
+          <h2>Featured Projects</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>E-commerce Platform</h3>
+            <p>A modern storefront with a smooth shopping flow and mobile-first design.</p>
+            <a href="#" aria-label="View E-commerce project">View Project</a>
+          </article>
+          <article class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>A personal brand website focused on storytelling, performance, and accessibility.</p>
+            <a href="#" aria-label="View Portfolio project">View Project</a>
+          </article>
+          <article class="project-card">
+            <h3>SaaS Dashboard</h3>
+            <p>A clean analytics dashboard with data visualization and reusable UI components.</p>
+            <a href="#" aria-label="View SaaS project">View Project</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container contact-wrap">
+        <div>
+          <p class="section-label">Contact</p>
+          <h2>Let’s build something great together</h2>
+          <p>Have a project in mind? Send me a message and I will get back to you soon.</p>
+        </div>
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your Name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
